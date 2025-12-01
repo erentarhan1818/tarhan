@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, ShieldCheck, Bug, Lock, Globe } from 'lucide-react';
+import { ArrowRight, ShieldCheck, Bug, Lock, Globe, Code } from 'lucide-react';
 import { Button } from "@/components/ui/button";
 
 const Hero = () => {
